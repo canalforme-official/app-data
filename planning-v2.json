@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "2026-11-29T23:58:55.416Z",
+    "lastUpdated": "2026-11-30T23:58:54.015Z",
     "weekNumber": 48,
     "ramadanStart": "2026-02-19",
     "ramadanEnd": "2026-03-19",
@@ -1463,6 +1463,17 @@
         "type": "100% Femmes"
       },
       {
+        "coursId": "cours-sprint",
+        "startTime": "17:30",
+        "endTime": "18:00",
+        "duration": 30,
+        "coachIds": [
+          "coach-youssef"
+        ],
+        "studioId": "studio-bpm",
+        "type": "Mixte"
+      },
+      {
         "coursId": "cours-mobility",
         "startTime": "17:30",
         "endTime": "18:30",
@@ -1483,18 +1494,6 @@
         ],
         "studioId": "studio-hergym",
         "type": "100% Femmes"
-      },
-      {
-        "coursId": "cours-rpm",
-        "startTime": "17:30",
-        "endTime": "18:30",
-        "duration": 60,
-        "coachIds": [
-          "coach-rabie",
-          "coach-youssef"
-        ],
-        "studioId": "studio-spin",
-        "type": "Mixte"
       },
       {
         "coursId": "cours-ceremony-hyrox",
@@ -1793,7 +1792,7 @@
         "type": "Mixte"
       },
       {
-        "coursId": "cours-zumba",
+        "coursId": "cours-circuit-training",
         "startTime": "09:30",
         "endTime": "10:30",
         "duration": 60,
@@ -2484,6 +2483,17 @@
           "type": "100% Femmes"
         },
         {
+          "coursId": "cours-sprint",
+          "startTime": "17:30",
+          "endTime": "18:00",
+          "duration": 30,
+          "coachIds": [
+            "coach-youssef"
+          ],
+          "studioId": "studio-bpm",
+          "type": "Mixte"
+        },
+        {
           "coursId": "cours-mobility",
           "startTime": "17:30",
           "endTime": "18:30",
@@ -2504,18 +2514,6 @@
           ],
           "studioId": "studio-hergym",
           "type": "100% Femmes"
-        },
-        {
-          "coursId": "cours-rpm",
-          "startTime": "17:30",
-          "endTime": "18:30",
-          "duration": 60,
-          "coachIds": [
-            "coach-rabie",
-            "coach-youssef"
-          ],
-          "studioId": "studio-spin",
-          "type": "Mixte"
         },
         {
           "coursId": "cours-ceremony-hyrox",
@@ -2814,7 +2812,7 @@
           "type": "Mixte"
         },
         {
-          "coursId": "cours-zumba",
+          "coursId": "cours-circuit-training",
           "startTime": "09:30",
           "endTime": "10:30",
           "duration": 60,
