@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-15T23:59:09.720Z",
-    "weekNumber": 50,
+    "lastUpdated": "2026-12-16T23:58:53.811Z",
+    "weekNumber": 51,
     "ramadanStart": "2026-02-19",
     "ramadanEnd": "2026-03-19",
     "periods": [
@@ -1194,17 +1194,6 @@
         "type": "Mixte"
       },
       {
-        "coursId": "cours-aquadynamic",
-        "startTime": "09:30",
-        "endTime": "10:30",
-        "duration": 60,
-        "coachIds": [
-          "coach-ouidiane"
-        ],
-        "studioId": "studio-aqua",
-        "type": "100% Femmes"
-      },
-      {
         "coursId": "cours-pilates",
         "startTime": "09:30",
         "endTime": "10:30",
@@ -1451,18 +1440,18 @@
         "type": "100% Femmes"
       },
       {
-        "coursId": "cours-sprint",
+        "coursId": "cours-mobility",
         "startTime": "17:30",
-        "endTime": "18:00",
-        "duration": 30,
+        "endTime": "18:30",
+        "duration": 60,
         "coachIds": [
-          "coach-youssef"
+          "coach-fatima"
         ],
-        "studioId": "studio-spin",
-        "type": "Mixte"
+        "studioId": "studio-hergym",
+        "type": "100% Femmes"
       },
       {
-        "coursId": "cours-mobility",
+        "coursId": "cours-move-condition",
         "startTime": "17:30",
         "endTime": "18:30",
         "duration": 60,
@@ -1473,15 +1462,15 @@
         "type": "Mixte"
       },
       {
-        "coursId": "cours-mobility",
+        "coursId": "cours-rpm",
         "startTime": "17:30",
         "endTime": "18:30",
         "duration": 60,
         "coachIds": [
-          "coach-fatima"
+          "coach-youssef"
         ],
-        "studioId": "studio-hergym",
-        "type": "100% Femmes"
+        "studioId": "studio-spin",
+        "type": "Mixte"
       },
       {
         "coursId": "cours-ceremony-hyrox",
@@ -1628,31 +1617,6 @@
         ],
         "studioId": "studio-aqua",
         "type": "100% Femmes"
-      },
-      {
-        "coursId": "cours-kids-boxing",
-        "startTime": "15:00",
-        "endTime": "16:00",
-        "duration": 60,
-        "coachIds": [
-          "coach-zoubir",
-          "coach-yasser"
-        ],
-        "studioId": "studio-rocky",
-        "type": "Mixte"
-      },
-      {
-        "coursId": "cours-kids-cross",
-        "startTime": "16:00",
-        "endTime": "17:00",
-        "duration": 60,
-        "coachIds": [
-          "coach-zoubir",
-          "coach-yasser",
-          "coach-nouredine"
-        ],
-        "studioId": "studio-infinity",
-        "type": "Mixte"
       },
       {
         "coursId": "cours-tabata",
@@ -1948,6 +1912,17 @@
         "type": "100% Femmes"
       },
       {
+        "coursId": "cours-tabata",
+        "startTime": "10:00",
+        "endTime": "11:00",
+        "duration": 60,
+        "coachIds": [
+          "coach-zakaria"
+        ],
+        "studioId": "studio-infinity",
+        "type": "Mixte"
+      },
+      {
         "coursId": "cours-aquagym",
         "startTime": "10:30",
         "endTime": "11:30",
@@ -1957,17 +1932,6 @@
         ],
         "studioId": "studio-aqua",
         "type": "100% Femmes"
-      },
-      {
-        "coursId": "cours-tabata",
-        "startTime": "10:30",
-        "endTime": "11:30",
-        "duration": 60,
-        "coachIds": [
-          "coach-zakaria"
-        ],
-        "studioId": "studio-infinity",
-        "type": "Mixte"
       },
       {
         "coursId": "cours-aquatonus",
@@ -2080,21 +2044,10 @@
         "type": "Mixte"
       },
       {
-        "coursId": "cours-trx",
+        "coursId": "cours-cx-training",
         "startTime": "20:00",
         "endTime": "20:30",
         "duration": 30,
-        "coachIds": [
-          "coach-yasser"
-        ],
-        "studioId": "studio-infinity",
-        "type": "Mixte"
-      },
-      {
-        "coursId": "cours-lesmills-yoga",
-        "startTime": "20:00",
-        "endTime": "21:00",
-        "duration": 60,
         "coachIds": [
           "coach-nouredine"
         ],
@@ -2125,57 +2078,9 @@
         ],
         "studioId": "studio-aqua",
         "type": "Mixte"
-      },
-      {
-        "coursId": "cours-kids-cross",
-        "startTime": "14:00",
-        "endTime": "15:00",
-        "duration": 60,
-        "coachIds": [
-          "coach-zoubir",
-          "coach-yasser"
-        ],
-        "studioId": "studio-infinity",
-        "type": "Mixte"
-      },
-      {
-        "coursId": "cours-kids-boxing",
-        "startTime": "15:00",
-        "endTime": "16:00",
-        "duration": 60,
-        "coachIds": [
-          "coach-zoubir",
-          "coach-yasser",
-          "coach-nouredine"
-        ],
-        "studioId": "studio-rocky",
-        "type": "Mixte"
-      },
-      {
-        "coursId": "cours-kids-natation",
-        "startTime": "16:00",
-        "endTime": "17:00",
-        "duration": 60,
-        "coachIds": [
-          "coach-nouredine"
-        ],
-        "studioId": "studio-aqua",
-        "type": "Mixte"
       }
     ],
-    "dimanche": [
-      {
-        "coursId": "cours-kids-natation",
-        "startTime": "09:30",
-        "endTime": "10:30",
-        "duration": 60,
-        "coachIds": [
-          "coach-zoubir"
-        ],
-        "studioId": "studio-aqua",
-        "type": "Mixte"
-      }
-    ]
+    "dimanche": []
   },
   "planningRegulierVersions": {
     "Planning Début 2026": {
@@ -2212,17 +2117,6 @@
           ],
           "studioId": "studio-infinity",
           "type": "Mixte"
-        },
-        {
-          "coursId": "cours-aquadynamic",
-          "startTime": "09:30",
-          "endTime": "10:30",
-          "duration": 60,
-          "coachIds": [
-            "coach-ouidiane"
-          ],
-          "studioId": "studio-aqua",
-          "type": "100% Femmes"
         },
         {
           "coursId": "cours-pilates",
@@ -2471,18 +2365,18 @@
           "type": "100% Femmes"
         },
         {
-          "coursId": "cours-sprint",
+          "coursId": "cours-mobility",
           "startTime": "17:30",
-          "endTime": "18:00",
-          "duration": 30,
+          "endTime": "18:30",
+          "duration": 60,
           "coachIds": [
-            "coach-youssef"
+            "coach-fatima"
           ],
-          "studioId": "studio-spin",
-          "type": "Mixte"
+          "studioId": "studio-hergym",
+          "type": "100% Femmes"
         },
         {
-          "coursId": "cours-mobility",
+          "coursId": "cours-move-condition",
           "startTime": "17:30",
           "endTime": "18:30",
           "duration": 60,
@@ -2493,15 +2387,15 @@
           "type": "Mixte"
         },
         {
-          "coursId": "cours-mobility",
+          "coursId": "cours-rpm",
           "startTime": "17:30",
           "endTime": "18:30",
           "duration": 60,
           "coachIds": [
-            "coach-fatima"
+            "coach-youssef"
           ],
-          "studioId": "studio-hergym",
-          "type": "100% Femmes"
+          "studioId": "studio-spin",
+          "type": "Mixte"
         },
         {
           "coursId": "cours-ceremony-hyrox",
@@ -2648,31 +2542,6 @@
           ],
           "studioId": "studio-aqua",
           "type": "100% Femmes"
-        },
-        {
-          "coursId": "cours-kids-boxing",
-          "startTime": "15:00",
-          "endTime": "16:00",
-          "duration": 60,
-          "coachIds": [
-            "coach-zoubir",
-            "coach-yasser"
-          ],
-          "studioId": "studio-rocky",
-          "type": "Mixte"
-        },
-        {
-          "coursId": "cours-kids-cross",
-          "startTime": "16:00",
-          "endTime": "17:00",
-          "duration": 60,
-          "coachIds": [
-            "coach-zoubir",
-            "coach-yasser",
-            "coach-nouredine"
-          ],
-          "studioId": "studio-infinity",
-          "type": "Mixte"
         },
         {
           "coursId": "cours-tabata",
@@ -2968,6 +2837,17 @@
           "type": "100% Femmes"
         },
         {
+          "coursId": "cours-tabata",
+          "startTime": "10:00",
+          "endTime": "11:00",
+          "duration": 60,
+          "coachIds": [
+            "coach-zakaria"
+          ],
+          "studioId": "studio-infinity",
+          "type": "Mixte"
+        },
+        {
           "coursId": "cours-aquagym",
           "startTime": "10:30",
           "endTime": "11:30",
@@ -2977,17 +2857,6 @@
           ],
           "studioId": "studio-aqua",
           "type": "100% Femmes"
-        },
-        {
-          "coursId": "cours-tabata",
-          "startTime": "10:30",
-          "endTime": "11:30",
-          "duration": 60,
-          "coachIds": [
-            "coach-zakaria"
-          ],
-          "studioId": "studio-infinity",
-          "type": "Mixte"
         },
         {
           "coursId": "cours-aquatonus",
@@ -3100,21 +2969,10 @@
           "type": "Mixte"
         },
         {
-          "coursId": "cours-trx",
+          "coursId": "cours-cx-training",
           "startTime": "20:00",
           "endTime": "20:30",
           "duration": 30,
-          "coachIds": [
-            "coach-yasser"
-          ],
-          "studioId": "studio-infinity",
-          "type": "Mixte"
-        },
-        {
-          "coursId": "cours-lesmills-yoga",
-          "startTime": "20:00",
-          "endTime": "21:00",
-          "duration": 60,
           "coachIds": [
             "coach-nouredine"
           ],
@@ -3145,57 +3003,9 @@
           ],
           "studioId": "studio-aqua",
           "type": "Mixte"
-        },
-        {
-          "coursId": "cours-kids-cross",
-          "startTime": "14:00",
-          "endTime": "15:00",
-          "duration": 60,
-          "coachIds": [
-            "coach-zoubir",
-            "coach-yasser"
-          ],
-          "studioId": "studio-infinity",
-          "type": "Mixte"
-        },
-        {
-          "coursId": "cours-kids-boxing",
-          "startTime": "15:00",
-          "endTime": "16:00",
-          "duration": 60,
-          "coachIds": [
-            "coach-zoubir",
-            "coach-yasser",
-            "coach-nouredine"
-          ],
-          "studioId": "studio-rocky",
-          "type": "Mixte"
-        },
-        {
-          "coursId": "cours-kids-natation",
-          "startTime": "16:00",
-          "endTime": "17:00",
-          "duration": 60,
-          "coachIds": [
-            "coach-nouredine"
-          ],
-          "studioId": "studio-aqua",
-          "type": "Mixte"
         }
       ],
-      "dimanche": [
-        {
-          "coursId": "cours-kids-natation",
-          "startTime": "09:30",
-          "endTime": "10:30",
-          "duration": 60,
-          "coachIds": [
-            "coach-zoubir"
-          ],
-          "studioId": "studio-aqua",
-          "type": "Mixte"
-        }
-      ]
+      "dimanche": []
     }
   },
   "icons": {
