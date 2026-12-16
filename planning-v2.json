@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-14T23:58:55.194Z",
+    "lastUpdated": "2026-12-15T23:59:09.720Z",
     "weekNumber": 50,
     "ramadanStart": "2026-02-19",
     "ramadanEnd": "2026-03-19",
@@ -96,18 +96,6 @@
         "name": "Fête de l’Indépendance",
         "inputMode": "auto",
         "fixedOrVariable": "nationale",
-        "daysCount": 1,
-        "planningKey": "ferie",
-        "planningAffiche": "Jours fériés",
-        "planning": "ferie"
-      },
-      {
-        "start": "2026-06-17",
-        "end": "2026-06-17",
-        "type": "férié",
-        "name": "1er Moharram",
-        "inputMode": "manuelle",
-        "fixedOrVariable": "religieuse",
         "daysCount": 1,
         "planningKey": "ferie",
         "planningAffiche": "Jours fériés",
@@ -4419,74 +4407,6 @@
   "planningRamadanVersions": {},
   "planningEteVersions": {},
   "planningFerieByDate": {
-    "2026-06-17": [
-      {
-        "coursId": "cours-gym-baton",
-        "startTime": "09:30",
-        "endTime": "10:30",
-        "duration": 60,
-        "coachIds": [
-          "coach-fatima"
-        ],
-        "studioId": "studio-hergym",
-        "type": "100% Femmes"
-      },
-      {
-        "coursId": "cours-bodycombat",
-        "startTime": "09:30",
-        "endTime": "10:30",
-        "duration": 60,
-        "coachIds": [
-          "coach-rabie"
-        ],
-        "studioId": "studio-atlas",
-        "type": "Mixte"
-      },
-      {
-        "coursId": "cours-aquagym",
-        "startTime": "10:30",
-        "endTime": "11:30",
-        "duration": 60,
-        "coachIds": [
-          "coach-fatima"
-        ],
-        "studioId": "studio-hergym",
-        "type": "100% Femmes"
-      },
-      {
-        "coursId": "cours-pilates",
-        "startTime": "16:30",
-        "endTime": "17:30",
-        "duration": 60,
-        "coachIds": [
-          "coach-fayza"
-        ],
-        "studioId": "studio-hergym",
-        "type": "100% Femmes"
-      },
-      {
-        "coursId": "cours-rpm",
-        "startTime": "17:30",
-        "endTime": "18:30",
-        "duration": 60,
-        "coachIds": [
-          "coach-hicham"
-        ],
-        "studioId": "studio-spin",
-        "type": "Mixte"
-      },
-      {
-        "coursId": "cours-aquagym",
-        "startTime": "17:30",
-        "endTime": "18:30",
-        "duration": 60,
-        "coachIds": [
-          "coach-fayza"
-        ],
-        "studioId": "studio-aqua",
-        "type": "100% Femmes"
-      }
-    ],
     "2026-07-30": [
       {
         "coursId": "cours-sprint",
