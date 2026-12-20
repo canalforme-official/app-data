@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-19T23:58:53.789Z",
+    "lastUpdated": "2026-12-20T16:56:55.292Z",
     "weekNumber": 51,
     "ramadanStart": "2026-02-19",
     "ramadanEnd": "2026-03-19",
@@ -4915,6 +4915,47 @@
             "duration": 30,
             "coachIds": [
               "coach-nouredine"
+            ],
+            "studioId": "studio-atlas",
+            "type": "Mixte"
+          }
+        ]
+      }
+    ],
+    "2026-12-21": [
+      {
+        "idBloc": "evt-1797785635915-r8zc",
+        "label": "Relancement des cours LesMills",
+        "eventTheme": "regulier",
+        "startTime": "17:30",
+        "endTime": "19:30",
+        "studios": [
+          "ATLAS"
+        ],
+        "courses": [
+          {
+            "coursId": "cours-bodypump",
+            "startTime": "17:30",
+            "endTime": "18:30",
+            "duration": 60,
+            "coachIds": [
+              "coach-zakaria",
+              "coach-youssef",
+              "coach-hicham"
+            ],
+            "studioId": "studio-atlas",
+            "type": "Mixte"
+          },
+          {
+            "coursId": "cours-bodycombat",
+            "startTime": "18:30",
+            "endTime": "19:30",
+            "duration": 60,
+            "coachIds": [
+              "coach-zakaria",
+              "coach-rabie",
+              "coach-yasser",
+              "coach-zoubir"
             ],
             "studioId": "studio-atlas",
             "type": "Mixte"
