@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-20T16:56:55.292Z",
+    "lastUpdated": "2026-12-20T17:24:26.914Z",
     "weekNumber": 51,
     "ramadanStart": "2026-02-19",
     "ramadanEnd": "2026-03-19",
@@ -4925,12 +4925,13 @@
     "2026-12-21": [
       {
         "idBloc": "evt-1797785635915-r8zc",
-        "label": "Relancement des cours LesMills",
+        "label": "",
         "eventTheme": "regulier",
         "startTime": "17:30",
-        "endTime": "19:30",
+        "endTime": "20:30",
         "studios": [
-          "ATLAS"
+          "ATLAS",
+          "SPIN"
         ],
         "courses": [
           {
@@ -4958,6 +4959,18 @@
               "coach-zoubir"
             ],
             "studioId": "studio-atlas",
+            "type": "Mixte"
+          },
+          {
+            "coursId": "cours-rpm",
+            "startTime": "19:30",
+            "endTime": "20:30",
+            "duration": 60,
+            "coachIds": [
+              "coach-fayza",
+              "coach-zakaria"
+            ],
+            "studioId": "studio-spin",
             "type": "Mixte"
           }
         ]
