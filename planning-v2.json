@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-23T23:58:53.686Z",
+    "lastUpdated": "2026-12-24T23:58:53.449Z",
     "weekNumber": 52,
     "ramadanStart": "2026-02-19",
     "ramadanEnd": "2026-03-19",
@@ -1800,10 +1800,10 @@
         "type": "100% Femmes"
       },
       {
-        "coursId": "cours-lesmills-yoga",
+        "coursId": "cours-yoga-30-min",
         "startTime": "18:00",
-        "endTime": "19:00",
-        "duration": 60,
+        "endTime": "18:30",
+        "duration": 30,
         "coachIds": [
           "coach-youssef"
         ],
@@ -2725,10 +2725,10 @@
           "type": "100% Femmes"
         },
         {
-          "coursId": "cours-lesmills-yoga",
+          "coursId": "cours-yoga-30-min",
           "startTime": "18:00",
-          "endTime": "19:00",
-          "duration": 60,
+          "endTime": "18:30",
+          "duration": 30,
           "coachIds": [
             "coach-youssef"
           ],
@@ -4691,34 +4691,6 @@
     ]
   },
   "planningEventsByDate": {
-    "2026-06-26": [
-      {
-        "idBloc": "evt-1782380013314-m7hl",
-        "label": "Lancement Yoga",
-        "eventTheme": "regulier",
-        "startTime": "18:30",
-        "endTime": "19:30",
-        "studios": [
-          "ATLAS",
-          "INFINITY"
-        ],
-        "courses": [
-          {
-            "coursId": "cours-lesmills-yoga",
-            "startTime": "18:30",
-            "endTime": "19:30",
-            "duration": 60,
-            "coachIds": [
-              "coach-yasser",
-              "coach-youssef",
-              "coach-nouredine"
-            ],
-            "studioId": "studio-atlas",
-            "type": "Mixte"
-          }
-        ]
-      }
-    ],
     "2026-06-29": [
       {
         "idBloc": "evt-1782386179734-6gq0",
