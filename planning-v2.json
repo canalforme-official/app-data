@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-25T23:58:57.235Z",
+    "lastUpdated": "2026-12-26T23:58:53.332Z",
     "weekNumber": 52,
     "ramadanStart": "2026-02-19",
     "ramadanEnd": "2026-03-19",
@@ -1177,7 +1177,7 @@
         "endTime": "09:30",
         "duration": 60,
         "coachIds": [
-          "coach-youssef"
+          "coach-rabie"
         ],
         "studioId": "studio-spin",
         "type": "Mixte"
@@ -1222,21 +1222,10 @@
         "duration": 60,
         "coachIds": [
           "coach-youssef",
-          "coach-zakaria"
+          "coach-maroua"
         ],
         "studioId": "studio-atlas",
         "type": "Mixte"
-      },
-      {
-        "coursId": "cours-zumba",
-        "startTime": "10:30",
-        "endTime": "11:30",
-        "duration": 60,
-        "coachIds": [
-          "coach-maroua"
-        ],
-        "studioId": "studio-hergym",
-        "type": "100% Femmes"
       },
       {
         "coursId": "cours-aquadynamic",
@@ -1321,8 +1310,8 @@
         "endTime": "19:30",
         "duration": 60,
         "coachIds": [
-          "coach-rabie",
-          "coach-zoubir"
+          "coach-zoubir",
+          "coach-yasser"
         ],
         "studioId": "studio-atlas",
         "type": "Mixte"
@@ -2102,7 +2091,7 @@
           "endTime": "09:30",
           "duration": 60,
           "coachIds": [
-            "coach-youssef"
+            "coach-rabie"
           ],
           "studioId": "studio-spin",
           "type": "Mixte"
@@ -2147,21 +2136,10 @@
           "duration": 60,
           "coachIds": [
             "coach-youssef",
-            "coach-zakaria"
+            "coach-maroua"
           ],
           "studioId": "studio-atlas",
           "type": "Mixte"
-        },
-        {
-          "coursId": "cours-zumba",
-          "startTime": "10:30",
-          "endTime": "11:30",
-          "duration": 60,
-          "coachIds": [
-            "coach-maroua"
-          ],
-          "studioId": "studio-hergym",
-          "type": "100% Femmes"
         },
         {
           "coursId": "cours-aquadynamic",
@@ -2246,8 +2224,8 @@
           "endTime": "19:30",
           "duration": 60,
           "coachIds": [
-            "coach-rabie",
-            "coach-zoubir"
+            "coach-zoubir",
+            "coach-yasser"
           ],
           "studioId": "studio-atlas",
           "type": "Mixte"
