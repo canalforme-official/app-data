@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-26T23:58:53.332Z",
+    "lastUpdated": "2026-12-27T23:58:53.917Z",
     "weekNumber": 52,
     "ramadanStart": "2026-02-19",
     "ramadanEnd": "2026-03-19",
@@ -1216,18 +1216,6 @@
         "type": "100% Femmes"
       },
       {
-        "coursId": "cours-lesmills-yoga",
-        "startTime": "10:30",
-        "endTime": "11:30",
-        "duration": 60,
-        "coachIds": [
-          "coach-youssef",
-          "coach-maroua"
-        ],
-        "studioId": "studio-atlas",
-        "type": "Mixte"
-      },
-      {
         "coursId": "cours-aquadynamic",
         "startTime": "11:30",
         "endTime": "12:30",
@@ -2128,18 +2116,6 @@
           ],
           "studioId": "studio-aqua",
           "type": "100% Femmes"
-        },
-        {
-          "coursId": "cours-lesmills-yoga",
-          "startTime": "10:30",
-          "endTime": "11:30",
-          "duration": 60,
-          "coachIds": [
-            "coach-youssef",
-            "coach-maroua"
-          ],
-          "studioId": "studio-atlas",
-          "type": "Mixte"
         },
         {
           "coursId": "cours-aquadynamic",
@@ -4669,61 +4645,6 @@
     ]
   },
   "planningEventsByDate": {
-    "2026-06-29": [
-      {
-        "idBloc": "evt-1782386179734-6gq0",
-        "label": "It's SummerTime",
-        "eventTheme": "regulier",
-        "startTime": "17:30",
-        "endTime": "20:30",
-        "studios": [
-          "ATLAS",
-          "INFINITY",
-          "SPIN"
-        ],
-        "courses": [
-          {
-            "coursId": "cours-bodypump-express",
-            "startTime": "17:30",
-            "endTime": "18:00",
-            "duration": 30,
-            "coachIds": [
-              "coach-zakaria",
-              "coach-youssef",
-              "coach-rabie"
-            ],
-            "studioId": "studio-atlas",
-            "type": "Mixte"
-          },
-          {
-            "coursId": "cours-bodycombat",
-            "startTime": "18:30",
-            "endTime": "19:30",
-            "duration": 60,
-            "coachIds": [
-              "coach-rabie",
-              "coach-yasser",
-              "coach-hicham"
-            ],
-            "studioId": "studio-atlas",
-            "type": "Mixte"
-          },
-          {
-            "coursId": "cours-rpm",
-            "startTime": "19:30",
-            "endTime": "20:30",
-            "duration": 60,
-            "coachIds": [
-              "coach-zakaria",
-              "coach-hicham",
-              "coach-nouredine"
-            ],
-            "studioId": "studio-spin",
-            "type": "Mixte"
-          }
-        ]
-      }
-    ],
     "2026-07-03": [
       {
         "idBloc": "evt-1782994564810-wofx",
