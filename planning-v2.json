@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-29T23:58:56.100Z",
+    "lastUpdated": "2026-12-30T15:24:31.010Z",
     "weekNumber": 52,
     "ramadanStart": "2026-02-19",
     "ramadanEnd": "2026-03-19",
@@ -28,6 +28,18 @@
         "planningKey": "ete",
         "planningAffiche": "Planning été",
         "planning": "ete"
+      },
+      {
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "férié",
+        "name": "Nouvel An",
+        "inputMode": "auto",
+        "fixedOrVariable": "nationale",
+        "daysCount": 1,
+        "planningKey": "ferie",
+        "planningAffiche": "Jours fériés",
+        "planning": "ferie"
       },
       {
         "start": "2026-07-30",
@@ -118,30 +130,6 @@
         "end": "2026-10-31",
         "type": "férié",
         "name": "Fête de l'unité",
-        "inputMode": "manuelle",
-        "fixedOrVariable": "nationale",
-        "daysCount": 1,
-        "planningKey": "ferie",
-        "planningAffiche": "Jours fériés",
-        "planning": "ferie"
-      },
-      {
-        "start": "2026-11-06",
-        "end": "2026-11-06",
-        "type": "férié",
-        "name": "Marche Verte",
-        "inputMode": "manuelle",
-        "fixedOrVariable": "nationale",
-        "daysCount": 1,
-        "planningKey": "ferie",
-        "planningAffiche": "Jours fériés",
-        "planning": "ferie"
-      },
-      {
-        "start": "2026-11-18",
-        "end": "2026-11-18",
-        "type": "férié",
-        "name": "Fête de l'Indépendance",
         "inputMode": "manuelle",
         "fixedOrVariable": "nationale",
         "daysCount": 1,
@@ -1664,12 +1652,13 @@
         "type": "Mixte"
       },
       {
-        "coursId": "cours-pilates",
+        "coursId": "cours-bodycombat",
         "startTime": "19:30",
         "endTime": "20:30",
         "duration": 60,
         "coachIds": [
-          "coach-nouredine"
+          "coach-nouredine",
+          "coach-zoubir"
         ],
         "studioId": "studio-atlas",
         "type": "Mixte"
@@ -1988,11 +1977,12 @@
         "type": "Mixte"
       },
       {
-        "coursId": "cours-bodycombat",
+        "coursId": "cours-pw-attack",
         "startTime": "18:30",
         "endTime": "19:30",
         "duration": 60,
         "coachIds": [
+          "coach-yasser",
           "coach-hicham"
         ],
         "studioId": "studio-atlas",
@@ -2566,12 +2556,13 @@
           "type": "Mixte"
         },
         {
-          "coursId": "cours-pilates",
+          "coursId": "cours-bodycombat",
           "startTime": "19:30",
           "endTime": "20:30",
           "duration": 60,
           "coachIds": [
-            "coach-nouredine"
+            "coach-nouredine",
+            "coach-zoubir"
           ],
           "studioId": "studio-atlas",
           "type": "Mixte"
@@ -2890,11 +2881,12 @@
           "type": "Mixte"
         },
         {
-          "coursId": "cours-bodycombat",
+          "coursId": "cours-pw-attack",
           "startTime": "18:30",
           "endTime": "19:30",
           "duration": 60,
           "coachIds": [
+            "coach-yasser",
             "coach-hicham"
           ],
           "studioId": "studio-atlas",
