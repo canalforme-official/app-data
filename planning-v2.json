@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-30T15:24:31.010Z",
-    "weekNumber": 52,
+    "lastUpdated": "2026-12-31T00:00:07.121Z",
+    "weekNumber": 53,
     "ramadanStart": "2026-02-19",
     "ramadanEnd": "2026-03-19",
     "periods": [
@@ -4637,90 +4637,6 @@
     ]
   },
   "planningEventsByDate": {
-    "2026-07-03": [
-      {
-        "idBloc": "evt-1782994564810-wofx",
-        "label": "Animation Mondial 2026",
-        "eventTheme": "maroc",
-        "startTime": "17:30",
-        "endTime": "20:30",
-        "studios": [
-          "ATLAS",
-          "INFINITY",
-          "SPIN"
-        ],
-        "courses": [
-          {
-            "coursId": "cours-jumping",
-            "startTime": "18:00",
-            "endTime": "18:30",
-            "duration": 0,
-            "coachIds": [
-              "coach-hicham",
-              "coach-nouredine",
-              "coach-rabie",
-              "coach-yasser",
-              "coach-youssef",
-              "coach-zakaria",
-              "coach-zoubir"
-            ],
-            "studioId": "studio-atlas",
-            "type": "Mixte"
-          },
-          {
-            "coursId": "cours-bodycombat-express",
-            "startTime": "18:30",
-            "endTime": "19:00",
-            "duration": 0,
-            "coachIds": [
-              "coach-hicham",
-              "coach-nouredine",
-              "coach-rabie",
-              "coach-yasser",
-              "coach-youssef",
-              "coach-zakaria",
-              "coach-zoubir"
-            ],
-            "studioId": "studio-atlas",
-            "type": "Mixte"
-          },
-          {
-            "coursId": "cours-animation-mondial",
-            "startTime": "19:00",
-            "endTime": "19:30",
-            "duration": 0,
-            "coachIds": [
-              "coach-hicham",
-              "coach-nouredine",
-              "coach-rabie",
-              "coach-yasser",
-              "coach-youssef",
-              "coach-zakaria",
-              "coach-zoubir"
-            ],
-            "studioId": "studio-atlas",
-            "type": "Mixte"
-          },
-          {
-            "coursId": "cours-rpm-express",
-            "startTime": "19:30",
-            "endTime": "20:00",
-            "duration": 0,
-            "coachIds": [
-              "coach-hicham",
-              "coach-nouredine",
-              "coach-rabie",
-              "coach-yasser",
-              "coach-youssef",
-              "coach-zakaria",
-              "coach-zoubir"
-            ],
-            "studioId": "studio-spin",
-            "type": "Mixte"
-          }
-        ]
-      }
-    ],
     "2026-10-30": [
       {
         "idBloc": "evt-1793133517921-3ir7",
