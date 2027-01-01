@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-31T23:58:52.948Z",
-    "weekNumber": 53,
+    "lastUpdated": "2027-01-01T23:58:55.516Z",
+    "weekNumber": 1,
     "ramadanStart": "2026-02-19",
     "ramadanEnd": "2026-03-19",
     "periods": [
       {
         "start": "2026-01-01",
-        "end": "2026-12-31",
+        "end": "2027-12-31",
         "type": "planning",
         "name": "Planning Début 2026",
         "inputMode": "manuelle",
@@ -16,30 +16,6 @@
         "planningKey": "regulier",
         "planningAffiche": "Planning Régulier",
         "planning": "regulier"
-      },
-      {
-        "start": "2026-08-01",
-        "end": "2026-08-30",
-        "type": "été",
-        "name": "Planning été 2026",
-        "inputMode": "manuelle",
-        "fixedOrVariable": "",
-        "daysCount": "",
-        "planningKey": "ete",
-        "planningAffiche": "Planning été",
-        "planning": "ete"
-      },
-      {
-        "start": "2027-01-01",
-        "end": "2027-01-01",
-        "type": "férié",
-        "name": "Nouvel An",
-        "inputMode": "auto",
-        "fixedOrVariable": "nationale",
-        "daysCount": 1,
-        "planningKey": "ferme",
-        "planningAffiche": "Fermé",
-        "planning": "ferme"
       },
       {
         "start": "2026-07-30",
@@ -52,6 +28,18 @@
         "planningKey": "ferie",
         "planningAffiche": "Jours fériés",
         "planning": "ferie"
+      },
+      {
+        "start": "2026-08-01",
+        "end": "2026-08-30",
+        "type": "été",
+        "name": "Planning été 2026",
+        "inputMode": "manuelle",
+        "fixedOrVariable": "",
+        "daysCount": "",
+        "planningKey": "ete",
+        "planningAffiche": "Planning été",
+        "planning": "ete"
       },
       {
         "start": "2026-08-14",
@@ -90,6 +78,30 @@
         "planning": "ferie"
       },
       {
+        "start": "2026-08-25",
+        "end": "2026-08-25",
+        "type": "férié",
+        "name": "Aïd Al Mawlid",
+        "inputMode": "manuelle",
+        "fixedOrVariable": "religieuse",
+        "daysCount": 1,
+        "planningKey": "ferme",
+        "planningAffiche": "Fermé",
+        "planning": "ferme"
+      },
+      {
+        "start": "2026-10-31",
+        "end": "2026-10-31",
+        "type": "férié",
+        "name": "Fête de l'unité",
+        "inputMode": "manuelle",
+        "fixedOrVariable": "nationale",
+        "daysCount": 1,
+        "planningKey": "ferie",
+        "planningAffiche": "Jours fériés",
+        "planning": "ferie"
+      },
+      {
         "start": "2026-11-06",
         "end": "2026-11-06",
         "type": "férié",
@@ -114,23 +126,47 @@
         "planning": "ferie"
       },
       {
-        "start": "2026-08-25",
-        "end": "2026-08-25",
+        "start": "2027-01-01",
+        "end": "2027-01-01",
         "type": "férié",
-        "name": "Aïd Al Mawlid",
-        "inputMode": "manuelle",
-        "fixedOrVariable": "religieuse",
+        "name": "Nouvel An",
+        "inputMode": "auto",
+        "fixedOrVariable": "nationale",
         "daysCount": 1,
         "planningKey": "ferme",
         "planningAffiche": "Fermé",
         "planning": "ferme"
       },
       {
-        "start": "2026-10-31",
-        "end": "2026-10-31",
+        "start": "2027-01-11",
+        "end": "2027-01-11",
         "type": "férié",
-        "name": "Fête de l'unité",
-        "inputMode": "manuelle",
+        "name": "Anniversaire du Manifeste de l’Indépendance",
+        "inputMode": "auto",
+        "fixedOrVariable": "nationale",
+        "daysCount": 1,
+        "planningKey": "ferie",
+        "planningAffiche": "Jours fériés",
+        "planning": "ferie"
+      },
+      {
+        "start": "2027-01-14",
+        "end": "2027-01-14",
+        "type": "férié",
+        "name": "Nouvel An Amazigh 2977 / 2027",
+        "inputMode": "auto",
+        "fixedOrVariable": "nationale",
+        "daysCount": 1,
+        "planningKey": "ferie",
+        "planningAffiche": "Jours fériés",
+        "planning": "ferie"
+      },
+      {
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "férié",
+        "name": "Fête du Travail",
+        "inputMode": "auto",
         "fixedOrVariable": "nationale",
         "daysCount": 1,
         "planningKey": "ferie",
@@ -385,16 +421,6 @@
       }
     },
     "horairesExceptionnelsByDate": {
-      "2026-07-04": {
-        "name": "Match Maroc - Canada",
-        "open1Label": "",
-        "open1": "09:00",
-        "close1": "18:00",
-        "open2Label": "",
-        "open2": "",
-        "close2": "",
-        "filterCoursesAfterClose": true
-      },
       "2026-07-09": {
         "name": "Match 1/4 Finale : Maroc - France",
         "open1Label": "",
